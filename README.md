@@ -12,7 +12,9 @@ Official code and model repository for:
 **Author:** Sandeep Hosamani  
 **Affiliation:** Independent Researcher, Vijayapura, Karnataka, India  
 **E-mail:** [hosamanisandeep8@gmail.com](mailto:hosamanisandeep8@gmail.com) | **ORCID:** [0009-0002-4851-7183](https://orcid.org/0009-0002-4851-7183)  
-**Manuscript:** [`manuscript/FloodShift_Manuscript.pdf`](manuscript/FloodShift_Manuscript.pdf)
+**Published in:** *ICTACT Journal on Data Science and Machine Learning*, Vol. 8, Issue 1, December 2026  
+**DOI:** [10.21917/ijdsml.2026.0216](https://doi.org/10.21917/ijdsml.2026.0216)  
+**Paper Page:** [https://sandeepssh.github.io/FloodShift/](https://sandeepssh.github.io/FloodShift/) | **Manuscript:** [`manuscript/FloodShift_Manuscript.pdf`](manuscript/FloodShift_Manuscript.pdf)
 
 ---
 
@@ -152,6 +154,26 @@ All 10 trained U-Net `.keras` models are tracked in [`experiments/weights/`](exp
 * `E7_Percentile_Intensity.keras` (90.1 MB) — Highest Bolivia IoU (**0.7313**)
 * `E8_ZScore_LeeFilter.keras` (90.1 MB) — $5\times 5$ Lee speckle-filtered baseline
 * `MinMax_Geometric.keras` (90.1 MB) — Min-Max with geometric augmentation
+
+---
+
+## 📜 Citation
+
+If you use this code or our findings in your research, please cite the published paper:
+
+```bibtex
+@article{hosamani2026floodshift,
+  title={Investigating the Interaction Between SAR Normalization and Data Augmentation for Cross-Regional Generalization in Sentinel-1 Water Segmentation},
+  author={Hosamani, Sandeep},
+  journal={ICTACT Journal on Data Science and Machine Learning},
+  volume={8},
+  number={1},
+  year={2026},
+  month={December},
+  doi={10.21917/ijdsml.2026.0216},
+  publisher={ICT Academy of Tamil Nadu}
+}
+```
 
 ---
 

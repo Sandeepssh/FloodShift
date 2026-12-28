@@ -12,10 +12,10 @@ Official code and model repository for the published research paper:
 **Author:** Sandeep Hosamani  
 **Affiliation:** Independent Researcher, Vijayapura, Karnataka, India  
 **E-mail:** [hosamanisandeep8@gmail.com](mailto:hosamanisandeep8@gmail.com) | **ORCID:** [0009-0002-4851-7183](https://orcid.org/0009-0002-4851-7183)  
-**Journal:** *ICTACT Journal on Data Science and Machine Learning* (Vol. 8, Issue 1, December 2026)  
+**Journal:** *ICTACT Journal on Data Science and Machine Learning* (Vol. 8, Issue 1, pp. 1208–1220, December 2026, ISSN: 2583-9292)  
 **Publisher:** ICT Academy of Tamil Nadu (`© ICT Academy of Tamil Nadu`)  
 **DOI:** [10.21917/ijdsml.2026.0216](https://doi.org/10.21917/ijdsml.2026.0216)  
-**Paper Landing Page:** [https://sandeepssh.github.io/FloodShift/](https://sandeepssh.github.io/FloodShift/)
+**Journal Page:** [ICTACT IJDSML](https://ictactjournals.in/ijdsml/) | **Paper Landing Page:** [https://sandeepssh.github.io/FloodShift/](https://sandeepssh.github.io/FloodShift/)
 
 ---
 
@@ -169,8 +169,10 @@ If you use this code or our findings in your research, please cite the published
   journal={ICTACT Journal on Data Science and Machine Learning},
   volume={8},
   number={1},
+  pages={1208--1220},
   year={2026},
   month={December},
+  issn={2583-9292},
   doi={10.21917/ijdsml.2026.0216},
   publisher={ICT Academy of Tamil Nadu}
 }

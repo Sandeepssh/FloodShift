@@ -173,6 +173,7 @@ If you use this code or our findings in your research, please cite the published
   month={December},
   issn={2583-9292},
   doi={10.21917/ijdsml.2026.0216},
+  url={https://www.ictactjournals.in/ijdsml/ArticleDetails?id=23775},
   publisher={ICT Academy of Tamil Nadu}
 }
 ```

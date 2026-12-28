@@ -10,7 +10,7 @@ Official code and model repository for the published research paper:
 **"Investigating the Interaction Between SAR Normalization and Data Augmentation for Cross-Regional Generalization in Sentinel-1 Water Segmentation"**
 
 **Author:** Sandeep Hosamani  
-**Affiliation:** Department of Computer Applications, Chetana BCA College (Affiliated to Rani Channamma University, Belagavi), Vijayapura, Karnataka, India  
+**Affiliation:** Chetana BCA College (Affiliated to Rani Channamma University, Belagavi), Vijayapura, Karnataka, India  
 **E-mail:** [hosamanisandeep8@gmail.com](mailto:hosamanisandeep8@gmail.com) | **ORCID:** [0009-0002-4851-7183](https://orcid.org/0009-0002-4851-7183)  
 **Journal:** *ICTACT Journal on Data Science and Machine Learning* (Vol. 8, Issue 1, pp. 1208–1220, December 2026, ISSN: 2583-9292)  
 **Publisher:** ICT Academy of Tamil Nadu (`© ICT Academy of Tamil Nadu`)  

@@ -4,17 +4,18 @@
 [![TensorFlow 2.13](https://img.shields.io/badge/TensorFlow-2.13-FF6F00.svg?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-blue.svg)](https://github.com/Sandeepssh/FloodShift/releases/tag/v1.0.0)
-[![Paper PDF](https://img.shields.io/badge/Paper-PDF-red.svg)](manuscript/FloodShift_Manuscript.pdf)
+[![Published in IJDSML](https://img.shields.io/badge/Published-ICTACT%20IJDSML%20Vol.8%20Iss.1-green.svg)](https://doi.org/10.21917/ijdsml.2026.0216)
 
-Official code and model repository for:  
+Official code and model repository for the published research paper:  
 **"Investigating the Interaction Between SAR Normalization and Data Augmentation for Cross-Regional Generalization in Sentinel-1 Water Segmentation"**
 
 **Author:** Sandeep Hosamani  
 **Affiliation:** Independent Researcher, Vijayapura, Karnataka, India  
 **E-mail:** [hosamanisandeep8@gmail.com](mailto:hosamanisandeep8@gmail.com) | **ORCID:** [0009-0002-4851-7183](https://orcid.org/0009-0002-4851-7183)  
-**Published in:** *ICTACT Journal on Data Science and Machine Learning*, Vol. 8, Issue 1, December 2026  
+**Journal:** *ICTACT Journal on Data Science and Machine Learning* (Vol. 8, Issue 1, December 2026)  
+**Publisher:** ICT Academy of Tamil Nadu (`© ICT Academy of Tamil Nadu`)  
 **DOI:** [10.21917/ijdsml.2026.0216](https://doi.org/10.21917/ijdsml.2026.0216)  
-**Paper Page:** [https://sandeepssh.github.io/FloodShift/](https://sandeepssh.github.io/FloodShift/) | **Manuscript:** [`manuscript/FloodShift_Manuscript.pdf`](manuscript/FloodShift_Manuscript.pdf)
+**Paper Landing Page:** [https://sandeepssh.github.io/FloodShift/](https://sandeepssh.github.io/FloodShift/)
 
 ---
 

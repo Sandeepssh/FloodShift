@@ -15,7 +15,7 @@ Official code and model repository for the published research paper:
 **Journal:** *ICTACT Journal on Data Science and Machine Learning* (Vol. 8, Issue 1, pp. 1208–1220, December 2026, ISSN: 2583-9292)  
 **Publisher:** ICT Academy of Tamil Nadu (`© ICT Academy of Tamil Nadu`)  
 **DOI:** [10.21917/ijdsml.2026.0216](https://doi.org/10.21917/ijdsml.2026.0216)  
-**Journal Page:** [ICTACT IJDSML](https://ictactjournals.in/ijdsml/) | **Paper Landing Page:** [https://sandeepssh.github.io/FloodShift/](https://sandeepssh.github.io/FloodShift/)
+**Published Paper:** [ICTACT IJDSML Article #23775](https://www.ictactjournals.in/ijdsml/ArticleDetails?id=23775) | **Paper Landing Page:** [https://sandeepssh.github.io/FloodShift/](https://sandeepssh.github.io/FloodShift/)
 
 ---
 
